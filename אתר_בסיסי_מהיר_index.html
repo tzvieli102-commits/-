@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="he">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>אתר בסיסי - גיטרה חשמלית</title>
+  <style>
+    :root{--bg:#0f1722;--card:#0b1220;--accent:#ff6b35;--muted:#9aa4b2;--glass:rgba(255,255,255,0.03)}
+    html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;direction:rtl}
+    body{background:linear-gradient(180deg,#07111a 0%,var(--bg) 100%);color:#e6eef6}
+    .container{max-width:980px;margin:28px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#ff925a);display:flex;align-items:center;justify-content:center;font-weight:700;color:#07111a}
+    nav a{color:var(--muted);text-decoration:none;margin-left:12px}
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;margin-top:28px;padding:24px;background:var(--glass);border-radius:12px}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    .actions{margin-top:12px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--accent);color:#07111a}
+    .btn-secondary{border:1px solid rgba(255,255,255,0.06);color:var(--muted);}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:14px;border-radius:10px}
+    footer{margin-top:26px;color:var(--muted);text-align:center;font-size:13px}
+    .contact{display:grid;grid-template-columns:1fr 320px;gap:16px;margin-top:18px}
+    .form{background:var(--card);padding:14px;border-radius:10px}
+    input,textarea,select{width:100%;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    label{font-size:13px;color:var(--muted);display:block;margin-bottom:6px}
+    @media(max-width:720px){.contact{grid-template-columns:1fr}header{flex-direction:column;align-items:flex-start}.hero{padding:16px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">G</div>
+        <div>
+          <div style="font-weight:700">גיטרה בקלות</div>
+          <div style="font-size:13px;color:var(--muted)">אתר תדמית מהיר — קובץ יחיד</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">אודות</a>
+        <a href="#lessons">שיעורים</a>
+        <a href="#contact">צור קשר</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title">אתר בסיסי לגיטריסט — מוכן לשימוש</h1>
+        <p class="lead">דף אחד נקי, רספונסיבי וקל לעריכה. תוכל לשים כאן תיאורים, קבצי שמע, טאב, או כפתור לרכישת שיעור.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#contact">שלח פנייה</a>
+          <a class="btn btn-secondary" href="#lessons">צפייה בשיעורים</a>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:center;justify-content:center">
+        <div style="width:220px;height:220px;border-radius:12px;background:linear-gradient(180deg,#071923,#0b1520);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(0,0,0,0.6)">
+          <div style="font-size:36px;font-weight:700">🎸</div>
+          <div style="font-size:13px;color:var(--muted);margin-top:8px">גיטרה חשמלית / פלאג-אין</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:18px">
+      <h2 style="margin:0 0 8px">מה יש כאן?</h2>
+      <div class="cards">
+        <div class="card">
+          <strong>שיעורי וידאו</strong>
+          <div style="color:var(--muted);margin-top:6px">הוספת קישורי יוטיוב או קבצי שמע לתצוגה נוחה.</div>
+        </div>
+        <div class="card">
+          <strong>טאבים וטאבלטורה</strong>
+          <div style="color:var(--muted);margin-top:6px">מקום להציב טאבים, PDF, ותווי נגינה.</div>
+        </div>
+        <div class="card">
+          <strong>צור קשר</strong>
+          <div style="color:var(--muted);margin-top:6px">טופס ליצירת קשר או כפתור mailto.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lessons" style="margin-top:18px">
+      <h2 style="margin:0 0 8px">דוגמא לשיעור מהיר</h2>
+      <div class="card">
+        <p style="margin:0;color:var(--muted)">שיעור פתיחה: מיפוי תווים על צוואר הגיטרה — שלב ראשון. מתאים לפסנתרנים ומתקדמים.</p>
+        <ol style="margin:12px 0 0 20px;color:var(--muted)">
+          <li>להגדיר את הכיוון</li>
+          <li>לזהות אוקטבה על מיתר 6</li>
+          <li>להעביר צורה של סולם מז'ור בין סריגים</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:18px">
+      <h2 style="margin:0 0 8px">צור קשר</h2>
+      <div class="contact">
+        <div class="form">
+          <form onsubmit="alert('טופס ניסיון — החלף בשרת אמיתי או mailto');return false">
+            <label>שם</label>
+            <input placeholder="שמך" />
+            <label style="margin-top:8px">מייל</label>
+            <input placeholder="you@example.com" />
+            <label style="margin-top:8px">הודעה</label>
+            <textarea rows="4" placeholder="רשום כאן בקשה"></textarea>
+            <div style="margin-top:10px"><button class="btn btn-primary" type="submit">שלח</button></div>
+          </form>
+        </div>
+
+        <div style="padding:12px;background:var(--card);border-radius:10px">
+          <h3 style="margin:0 0 8px">פרטים מהירים</h3>
+          <p style="margin:0;color:var(--muted)">כתובת מייל: <strong>you@domain.com</strong></p>
+          <p style="margin:8px 0 0;color:var(--muted)">הוספת כפתור PayPal / ביט / לינק ל־YouTube קלה לשילוב.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      עוצב במהירות — אפס תלות חיצונית. העתק את הקובץ ל־<code>index.html</code> ופתח בדפדפן כדי לראות.
+    </footer>
+  </div>
+
+</body>
+</html>
